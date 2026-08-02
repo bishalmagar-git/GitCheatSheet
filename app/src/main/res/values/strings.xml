@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Git Cheat Sheet — App resources: strings.
+    All user-facing text lives here (or in compiled Kotlin content data)
+    so the app is fully localizable.
+-->
+<resources>
+    <string name="app_name">Git Cheat Sheet</string>
+    <string name="app_tagline">Master Git, offline</string>
+    <string name="developer_name">Kafka</string>
+
+    <string name="splash_text">Git Cheat Sheet</string>
+
+    <string name="search">Search</string>
+    <string name="close">Close</string>
+    <string name="back">Back</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="favorite">Favorite</string>
+    <string name="unfavorite">Remove from favorites</string>
+    <string name="expand">Expand</string>
+    <string name="collapse">Collapse</string>
+    <string name="clear">Clear</string>
+    <string name="reset">Reset</string>
+    <string name="cancel">Cancel</string>
+    <string name="confirm">Confirm</string>
+    <string name="ok">OK</string>
+    <string name="error">Error</string>
+    <string name="retry">Retry</string>
+
+    <string name="tab_home">Home</string>
+    <string name="tab_commands">Commands</string>
+    <string name="tab_learn">Learn</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="tab_settings">Settings</string>
+</resources>

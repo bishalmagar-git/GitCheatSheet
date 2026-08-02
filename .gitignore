@@ -1,0 +1,27 @@
+# Gradle
+.gradle/
+build/
+
+# Local machine configuration
+local.properties
+
+# Kotlin
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Android
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Build artifacts
+*.apk
+*.aab
+*.keystore
+
+# OS
+.DS_Store

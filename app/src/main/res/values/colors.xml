@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Git Cheat Sheet — Legacy color resources.
+    Only used by the pre-Compose splash theme; the Compose UI reads colors
+    from core/ui/theme/Color.kt.
+-->
+<resources>
+    <color name="splash_background">#1C1816</color>
+    <color name="splash_icon_background">#1C1816</color>
+</resources>

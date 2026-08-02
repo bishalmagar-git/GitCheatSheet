@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Git Cheat Sheet — Adaptive icon foreground.
+    The white Git mark sits fully inside the 66dp adaptive-icon safe zone
+    (the mark spans 42dp), so it renders correctly on every launcher shape.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Rounded hexagon outline: flat top/bottom, points left/right. -->
+    <path
+        android:pathData="M43.5,42 L64.5,42 L75,54 L64.5,66 L43.5,66 L33,54 Z"
+        android:strokeColor="#F4EDE8"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Vertical stem from the top edge into the bottom circle. -->
+    <path
+        android:pathData="M54,44.5 L54,55"
+        android:strokeColor="#F4EDE8"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+
+    <!-- Top-left circle. -->
+    <path
+        android:pathData="M45,51 m-5.5,0 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0"
+        android:fillColor="#F4EDE8" />
+
+    <!-- Top-right circle. -->
+    <path
+        android:pathData="M63,51 m-5.5,0 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0"
+        android:fillColor="#F4EDE8" />
+
+    <!-- Bottom circle. -->
+    <path
+        android:pathData="M54,60.5 m-5.5,0 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0"
+        android:fillColor="#F4EDE8" />
+</vector>
